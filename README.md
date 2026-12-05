@@ -1,45 +1,60 @@
-# Welcome Page Website 👋
+# Hi, I'm Muhammad Khan Unar 👋
 
-## 📌 About the Project
-This project is a simple and modern Welcome Page designed to create a friendly first impression for visitors. It provides a clean, attractive, and user-friendly interface.
+### 💻 Computer Science Student | Aspiring AI Engineer | Software Developer
 
-## ✨ Features
-- Modern and clean user interface
-- Responsive design
-- Attractive welcome message
-- Simple and easy navigation
-- User-friendly layout
+Welcome to my GitHub profile! I'm a Computer Science student at Iqra University, Karachi, Pakistan, passionate about software development, Artificial Intelligence, and Machine Learning.
 
-## 🛠️ Technologies Used
-- HTML5
-- CSS3
+## 🚀 About Me
+
+- 🎓 BS Computer Science Student (2024–2028)
+- 💻 Interested in Software Engineering and AI/ML
+- 🌱 Currently learning advanced programming and AI technologies
+- 🔭 Building real-world software and web development projects
+- 🎯 My goal is to become an AI/ML Engineer
+- 🤝 Open to internships, collaborations, and learning opportunities
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- Java
+- C++
 - JavaScript
 
-## 🚀 Getting Started
-1. Clone this repository:
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-2. Open the project folder.
-3. Open `index.html` in your browser.
+**Web Development**
+- HTML5
+- CSS3
+- React.js
+- Node.js
 
-## 📂 Project Structure
-```text
-Welcome-Page/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+**Tools & Technologies**
+- Git & GitHub
+- Visual Studio Code
+- SQL
+- AI Tools
 
-## 🎯 Purpose
-The purpose of this project is to practice frontend web development and build an attractive welcome page using modern web technologies.
+## 📌 Featured Projects
 
-## 👨‍💻 Author
-**Muhammad Khan Unar**
+- **Intelligent Disaster Response Route Optimization System** – Using graph algorithms to optimize emergency response routes.
+- **AI Travel Planner** – An AI-based travel planning project.
+- **Snap Optimizer AI** – An AI-focused project.
+- **Rice Mills Website** – A business website for rice milling operations.
 
-Computer Science Student | Aspiring Software Engineer
+## 🎓 Education
 
-## 📄 License
-This project is created for educational and learning purposes.
+**Bachelor of Science in Computer Science (BSCS)**  
+Iqra University, Karachi, Pakistan  
+2024 – 2028
+
+## 🌐 Connect With Me
+
+- GitHub: [@muhammadkhan1839](https://github.com/muhammadkhan1839)
+- LinkedIn: [Muhammad Khan](https://www.linkedin.com/)
+
+## 💡 My Vision
+
+To build innovative technology solutions, develop intelligent AI-powered applications, and contribute to the future of Artificial Intelligence.
+
+---
+
+⭐ *"Keep Learning, Keep Building, Keep Growing!"*
